@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+.venv/
+venv/
+*.log
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+*.json
+!examples/*.json
+ideas/
+*.pdf
